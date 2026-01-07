@@ -32,7 +32,7 @@ pathdiff = "0.2"
 walkdir = "2"
 mime_guess = "2"
 file-size = "1"
-simple-fs = "0.8.1"
+simple-fs = "0.9.2"
 # -- Aws 
 aws-config = "1.4"
 aws-runtime = "1.2"
